@@ -32,3 +32,7 @@ Using what I have learned from the VR Tutorials I must create a small VR Tableto
 ## User Interface:
 - Start Scene with a simple introduction and basic explanation of the rules, hidden once all messages have been read.
 - Pressing the reset scene button prompts the user with a button if they would like to reload the scene.
+- When the user triggers the dice it displays an UI Message display what number they got from their roll.
+
+# Reflection
+After finishing the project I was happy enough with the features and making sure it showed my understanding of the features learned from the tutorials and having everything working and fixing any bugs with the project, but due to time constraints there was some bonus features I would have liked to add to the project if I had more time, such as AI opponents so the player would be prompted to choose a colour and then be able to play against other opponents with win conditions. Another feature I would've I liked to do was spruce up some of the UI elements and features of hiding the UI and displaying game features like displaying a message not being able to play a piece on an area.
