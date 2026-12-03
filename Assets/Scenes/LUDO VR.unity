@@ -365682,8 +365682,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 876656116}
   - {fileID: 1536862157}
+  - {fileID: 876656116}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &416549199
@@ -901983,7 +901983,7 @@ GameObject:
   - component: {fileID: 1320156634}
   - component: {fileID: 1320156633}
   m_Layer: 2
-  m_Name: Text Canvas
+  m_Name: Player UI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -902624,6 +902624,7 @@ Transform:
   - {fileID: 761083085}
   - {fileID: 1563904802}
   - {fileID: 982202449}
+  - {fileID: 1712036642}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1326999122
@@ -1015878,7 +1015879,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5762266606331540366, guid: 9c712a102fe9eac43a2069589fbb33d1, type: 3}
       propertyPath: m_Name
-      value: Canvas (1)
+      value: Base Canvas
       objectReference: {fileID: 0}
     - target: {fileID: 6281725722715540382, guid: 9c712a102fe9eac43a2069589fbb33d1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1095264,13 +1095265,13 @@ Transform:
   m_GameObject: {fileID: 1712036641}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -12.1, y: 0.6099999, z: -6.35}
+  m_LocalPosition: {x: -2.5169907, y: -2.12888, z: -3.88511}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2110380895}
   - {fileID: 1179796854}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1326166611}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1712036643
 MonoBehaviour:
@@ -1295340,5 +1295341,4 @@ SceneRoots:
   - {fileID: 1400141104}
   - {fileID: 1519007839}
   - {fileID: 416258825}
-  - {fileID: 1712036642}
   - {fileID: 1326166611}
